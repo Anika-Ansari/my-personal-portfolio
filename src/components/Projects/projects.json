@@ -1,0 +1,86 @@
+[
+  {
+    "name": "My React Website",
+    "link": "https://github.com/Anika-Ansari/my-react-website",
+    "linkType": "View Code",
+    "description": "E-commerce website built with React.js featuring product listings, cart, and checkout functionality.",
+    "technologies": ["React", "TailwandCss"]
+  },
+  {
+    "name": "Olx Clone",
+    "link": "https://github.com/Anika-Ansari/OLX-WEBSITE-CLONE",
+    "linkType": "View Code",
+    "description": "OLX website clone built with HTML, CSS, and JavaScript during my early learning phase.",
+    "technologies": ["React", "TypeScript", "CSS", "HTML"]
+  },
+  {
+    "name": "Sundown Website",
+    "link":"https://github.com/Anika-Ansari/Sundown-Website",
+    "linkType": "View Code",
+    "description": "Modern Sundown website clone with smooth scrolling and subtle animations.",
+    "technologies": [ "HTML","CSS","locomotive JS","Swipper JS" ]
+  },
+  {
+    "name": "Calculator",
+    "link": "https://github.com/Anika-Ansari/calculator",
+    "linkType": "View Code",
+    "description": "Basic calculator built with HTML, CSS, and JavaScript for performing arithmetic operations.",
+    "technologies": ["html", "CSS", "Javascript"]
+  },
+  {
+    "name": "Quiz App",
+    "link": "https://github.com/Anika-Ansari/Quiz-App",
+    "linkType": "View Code",
+    "description":"Quiz application built with HTML, CSS, and JavaScript featuring multiple-choice questions and score tracking." ,
+    "technologies": [ "Javascript", "CSS", "HTML"]
+  },
+  {
+    "name": "Weather Info",
+    "link": "https://github.com/Anika-Ansari/weather-app",
+    "linkType": "View Code",
+    "description": "Weather application built with HTML, CSS, and JavaScript to display real-time weather data for any location.",
+    "technologies": [ "CSS", "HTML","Javascript"]
+  },
+  {
+    "name": "Login Sign up with Firebase",
+    "link": "https://github.com/Anika-Ansari/login-sign-up-with-firebase",
+    "linkType": "View Code",
+    "description":"User authentication system built with HTML, CSS, JavaScript, and Firebase for secure login and signup." ,
+    "technologies": [ "HTML","CSS","Javascript","firebase"]
+  },
+  {
+    "name": "Todo App with React",
+    "link": "https://github.com/Anika-Ansari/Todoapp-with-react",
+    "linkType": "View Code",
+    "description": "To-Do application built with React.js for adding, managing, and deleting tasks.",
+    "technologies": ["React", "TailwandCss"]
+  },
+  {
+    "name": "Tic-Tac-Toe-Game",
+    "link": "https://github.com/Anika-Ansari/Tic-Tac-Toe-Game",
+    "linkType": "View Code",
+    "description": "Interactive Tic Tac Toe game built with HTML, CSS, and JavaScript for two players.",
+    "technologies": ["Javascript", "CSS", "HTML"]
+  },
+  {
+    "name": "Background Changer",
+    "link": "https://github.com/Anika-Ansari/Background-Changer",
+    "linkType": "View Code",
+    "description": "Background color changer built with React.js for dynamic theme updates.",
+    "technologies": ["React","TailwandCss", "HTML"]
+  },
+  {
+    "name": "Counter App",
+    "link": "https://github.com/Anika-Ansari/Counter-with-react",
+    "linkType": "View Code",
+    "description": "Counter application built with React.js to increment, decrement.",
+    "technologies": ["React", "CSS", "HTML"]
+  },
+  {
+    "name": "Task Management System",
+    "link": "https://github.com/Anika-Ansari/Task-manaegement-system",
+    "linkType": "View Code",
+    "description": "Task management system to create, track, and move tasks across To-Do, In-Progress, and Done.",
+    "technologies": ["firebase", "Javascript", "CSS", "HTML"]
+  }
+]

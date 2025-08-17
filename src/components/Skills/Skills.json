@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Programming Languages",
+    "subSkills": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ]
+  },
+  {
+    "name": "Databases",
+    "subSkills": [
+      "MongoDB",
+      "NodeJS",
+      "firebase"
+    ]
+  },
+  {
+    "name": "Frameworks / Libraries",
+    "subSkills": [
+      "ReactJS",
+      "ExpressJS",
+      "Bootstarp",
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "name": "Tools & Platforms",
+    "subSkills": [
+      "Git",
+      "GitHub",
+      "postman",
+      "VS Code"
+    ]
+  }
+]
